@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 venv/
 .env
+
+# macOS 自动生成，不进仓库
+.DS_Store
